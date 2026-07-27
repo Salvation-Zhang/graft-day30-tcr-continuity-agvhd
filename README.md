@@ -14,3 +14,10 @@ The four-component continuity composite is the primary analysis. Graft-rank and 
 
 ## Reproducibility
 The supplied clone-level table contains 491 graft-anchored clonotypes and was reproduced from the public GSE295359 cell-level metadata. Local development paths have been removed from this repository package.
+
+## Permanent links
+- GitHub: https://github.com/Salvation-Zhang/graft-day30-tcr-continuity-agvhd
+- All-version Zenodo DOI: https://doi.org/10.5281/zenodo.21623428
+
+## License
+Analysis code is released under the MIT License. Derived tables should be cited using the Zenodo DOI above; original source datasets remain subject to their source-study terms.
